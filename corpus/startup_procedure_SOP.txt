@@ -1,0 +1,229 @@
+AXIOM PETROCHEMICAL HALDIA UNIT 2
+STANDARD OPERATING PROCEDURE
+Document: SOP-HLD-U2-OPS-001
+Title: Unit 2 Startup Sequence — Crude Distillation Unit
+Revision: 5 | Effective Date: 15-January-2024
+Author: V. Singh (Plant Engineer) | Approved: R. Das (Plant Head)
+Reference Standards: OISD-STD-116, OISD-STD-118, Factory Act Section 31
+
+==========================================================================
+1. PURPOSE AND SCOPE
+==========================================================================
+This Standard Operating Procedure defines the step-by-step startup
+sequence for AXIOM Petrochemical Haldia Unit 2 Crude Distillation Unit
+(CDU). This procedure applies to:
+- Cold startup (unit completely shut down >24 hours)
+- Warm startup (unit shut down <24 hours, equipment still warm)
+- Post-maintenance restart (following planned or unplanned shutdown)
+
+All equipment referenced in this procedure must be checked against
+current maintenance records before startup is authorized. Equipment
+with open P1 work orders (urgent maintenance) must be cleared by
+Maintenance Supervisor before startup authorization is granted.
+
+SAFETY AUTHORITY: The Shift Charge Engineer (SCE) holds startup
+authority. No startup step may proceed without SCE verbal or written
+authorization. In case of safety concern at any step, any personnel
+has the right and obligation to call a STOP WORK.
+
+Applicable Regulations:
+- OISD-STD-116: Inspection of pressure vessels (V-301 through V-305)
+- OISD-STD-118: Safety requirements for rotary equipment
+- Factory Act 1948, Section 31: Pressure plant safety examination
+- PNGRB Regulations 2006: Pipeline safety requirements
+- Environmental Clearance EC-2019-HLD-042: Emission limits during startup
+
+==========================================================================
+2. PRE-STARTUP CHECKLIST (Complete 4 hours before startup)
+==========================================================================
+
+2.1 SAFETY CLEARANCES
+□ Step 2.1.1: Confirm all Permits-to-Work (PTW) from last shutdown are
+  closed and signed off by Shift Incharge
+□ Step 2.1.2: Verify no maintenance personnel working in Unit 2
+  battery limits — check PTW register and conduct headcount
+□ Step 2.1.3: Confirm all blinds removed (Blind List BL-HLD-U2-2024
+  to be fully reconciled — zero blinds outstanding)
+□ Step 2.1.4: Fire and gas detection system test — all detectors
+  responding (test certificate from Instrumentation dept required)
+□ Step 2.1.5: Emergency Shutdown System (ESD) function test —
+  conduct partial stroke test on all ESDVs. Record in test log.
+□ Step 2.1.6: SAFETY CHECKPOINT: SCE sign-off required before proceeding.
+
+2.2 PRESSURE VESSEL INSPECTION (OISD-STD-116 Compliance)
+□ Step 2.2.1: V-301 (Feed Surge Drum): Confirm OISD inspection current.
+  Check: UT survey <12 months, PSV certification current, pressure test
+  certificate valid. Reference: OISD Compliance Register CR-2024-Q1.
+□ Step 2.2.2: V-302 (Reflux Accumulator): Confirm PSV-302 certification
+  current per Factory Act Section 31. WARNING: As of Q1 2024 audit,
+  PSV-302 certification was overdue. Verify corrective action NC-2024-
+  V302-001 has been completed before authorizing startup.
+□ Step 2.2.3: V-303 (Crude Flash Drum): Confirm PSV certification current.
+  PSV-303A/B due June/July 2024 — verify status.
+□ Step 2.2.4: V-304 (Product Buffer): WARNING — UT survey overdue per
+  NC-2024-V304-001. Do NOT authorize startup of V-304 until UT survey
+  completed and reviewed by Plant Engineer. Temporary measure: operate
+  at 80% design pressure pending UT clearance if SCE authorizes in writing.
+□ Step 2.2.5: V-305 (Slops Drum): WARNING — UT survey overdue per
+  NC-2024-V305-001. Same restriction as V-304. Reduce to 70% design
+  pressure if UT survey not completed.
+□ Step 2.2.6: SAFETY CHECKPOINT: All pressure vessel records reviewed
+  by SCE. Signed authorization required.
+
+2.3 ROTATING EQUIPMENT STATUS (OISD-STD-118 Compliance)
+□ Step 2.3.1: P-101 (Crude Feed Pump): Review latest maintenance record.
+  WARNING: P-101 has active WOs for vibration (3.8 mm/s) and mechanical
+  seal weeping as of May 2024. MANDATORY: Confirm seal replacement
+  WO-2024-0519 is complete before authorizing P-101 startup. If P-101
+  not ready, confirm P-102 is available as primary pump.
+□ Step 2.3.2: P-103 (Overhead Pump): Check vibration reading <2.8 mm/s
+  and bearing temperature <80°C. Review last PM record.
+□ Step 2.3.3: P-105 (Bottoms Pump): Check vibration and temperature.
+  High temperature service — verify cooling water to bearing housing active.
+□ Step 2.3.4: C-401 (Overhead Gas Compressor): Review start-up procedure
+  SOP-HLD-U2-OPS-003. Confirm inter-stage cooler HE-201 in service.
+  Check suction temperature <45°C before starting (ref: INC-2022-C401).
+□ Step 2.3.5: All pumps and compressors: Confirm coupling guards installed
+  and secured. Rotating equipment shall not be started with coupling
+  guards removed.
+□ Step 2.3.6: SAFETY CHECKPOINT: SCE and Maintenance Supervisor sign-off.
+
+==========================================================================
+3. STARTUP SEQUENCE — UTILITIES FIRST
+==========================================================================
+
+3.1 COOLING WATER SYSTEM
+□ Step 3.1.1: Start cooling water header pump (CW-001) and confirm
+  supply pressure 3.5 bar(g) at Unit 2 battery limit.
+□ Step 3.1.2: Open cooling water to all heat exchanger tube sides:
+  HE-201 (Overhead Condenser), HE-202 (Cooler), HE-203 (not applicable —
+  crude/condensate service, no cooling water), HE-204, HE-205.
+□ Step 3.1.3: Confirm cooling water return temperature <40°C.
+  If >40°C: check cooling tower operation before proceeding.
+□ Step 3.1.4: Open bearing cooling water to P-105 (bottoms pump).
+  Confirm flow on indicator FI-5021 (>0.5 m³/hr).
+
+3.2 STEAM SYSTEM
+□ Step 3.2.1: Introduce LP steam (3.5 bar) to steam tracing headers.
+  Allow 30 minutes for tracing to heat up before introducing hydrocarbon.
+□ Step 3.2.2: Introduce MP steam (10 bar) to reboiler service.
+  Note: Reboiler E-101 startup requires separate procedure SOP-HLD-U2-OPS-002.
+□ Step 3.2.3: All steam traps on Unit 2: verify discharge to condensate
+  header. Confirm condensate recovery >85% (flow meter FT-511).
+
+3.3 INSTRUMENT AIR
+□ Step 3.3.1: Confirm instrument air pressure at Unit 2 header:
+  minimum 6.5 bar(g) (alarm setpoint 5.5 bar).
+□ Step 3.3.2: All control valves: Confirm fail-safe position correct.
+  Pressure control valves: fail-open. Level control valves: fail-closed.
+□ Step 3.3.3: Verify all analyzers (O₂, H₂S, HC) functional and calibrated.
+
+==========================================================================
+4. STARTUP SEQUENCE — CRUDE FEED
+==========================================================================
+
+□ Step 4.1: Open crude feed supply valve FCV-101 manually to 10%
+  (initial slow introduction). Confirm crude is available at battery
+  limit (check with Tank Farm operator — confirm TK-001 pump operating).
+
+□ Step 4.2: START P-101 (Crude Feed Pump) or P-102 (if P-101 not cleared):
+  [a] Confirm suction valve (XV-101) open
+  [b] Confirm discharge valve (XV-102) cracked open 15%
+  [c] Start motor (MCC Panel A, Breaker A-12)
+  [d] Confirm motor amps normal (design: 45A, max starting: 120A for <3 sec)
+  [e] Slowly open discharge valve to 100% over 2 minutes
+  [f] Confirm suction pressure PI-101 = 1.8 bar(g) (min: 1.5 bar)
+  [g] Confirm discharge pressure PI-102 = 8.5 bar(g)
+  [h] Check vibration (listen) and bearing temperature (touch test)
+      WARNING: If vibration audibly high or bearing hot, STOP PUMP
+      immediately and investigate before restart.
+
+□ Step 4.3: Introduce crude to V-301 (Feed Surge Drum).
+  Control level LCV-301 to 50% (auto mode). Confirm LIC-301 responding.
+
+□ Step 4.4: Route crude through HE-203 (Crude Preheat Exchanger).
+  [a] Open hot condensate supply to HE-203 tube side.
+  [b] Open crude to HE-203 shell side (XV-2031).
+  [c] Monitor HE-203 shell-side outlet temperature TI-2031.
+      Expected temperature: 135°C (±5°C).
+      WARNING: If outlet temperature <125°C, indicates HE-203 fouling.
+      Reference current inspection status — HE-203 fouling under monitoring.
+      Proceed but increase monitoring frequency to hourly readings.
+  [d] Monitor HE-203 differential pressure PDI-2031.
+      Expected: 0.4–0.8 bar (current elevated at 0.8 bar — document).
+      If dP >1.0 bar: stop crude flow and notify Plant Engineer.
+
+□ Step 4.5: Introduce crude to distillation column C-101 (Crude Tower).
+  Note: Column startup sequence is detailed in SOP-HLD-U2-OPS-002.
+
+==========================================================================
+5. STARTUP SEQUENCE — OVERHEAD AND PRODUCTS
+==========================================================================
+
+□ Step 5.1: Start P-103 (Overhead Pump) once column overhead level
+  established (LIC-501 >25%). Same startup sequence as Step 4.2.
+
+□ Step 5.2: Start P-105 (Bottoms Pump) once column bottoms level
+  established (LIC-601 >30%). Confirm cooling water to bearing housing
+  active (Step 3.1.4) before starting — bottoms service is hot (180°C).
+
+□ Step 5.3: Place V-302 (Reflux Accumulator) in service.
+  WARNING: Verify PSV-302 certification status (NC-2024-V302-001)
+  before pressurizing V-302 above 50% design pressure.
+  [a] Slowly pressurize V-302 — open overhead vapor inlet XV-5001 to 20%
+  [b] Monitor pressure PIC-502 — confirm control responding
+  [c] Once level LIC-502 >30%, start reflux to column via P-104
+
+□ Step 5.4: Place V-303 (Crude Flash Drum) in service.
+  Startup standard — no current compliance concerns.
+
+□ Step 5.5: SAFETY CHECKPOINT — FULL STARTUP AUTHORIZATION:
+  SCE confirms: All pressures normal, all temperatures rising as expected,
+  no alarms active, no visible leaks. Declare unit in NORMAL STARTUP MODE.
+  Enter time and sign in Control Room Log Book (CRLB-2024, Page current).
+
+==========================================================================
+6. STARTUP MONITORING (First 4 Hours)
+==========================================================================
+
+During first 4 hours post-startup, operator must walk unit every 30 minutes
+and record the following in the Startup Log (Form SL-001):
+
+Equipment checks required every 30 minutes:
+- P-101 or P-102: Vibration (listen), bearing temp (touch/IR), seal condition
+- HE-203: Outlet temperature, differential pressure
+- V-301, V-302: Level and pressure
+- C-401 (if running): Suction temperature, inter-stage pressure
+
+First 4-hour monitoring requirements from OISD-STD-118 for rotating equipment:
+The shift engineer must verify that no rotating equipment is exhibiting
+vibration >2.8 mm/s or bearing temperature >80°C during the first 4 hours
+of startup. If either limit is exceeded, equipment must be shut down
+and root cause investigated before restart.
+
+Reference: OISD-STD-118, Clause 7.4 — Post-maintenance startup requirements.
+
+==========================================================================
+7. EMERGENCY SHUTDOWN FROM STARTUP MODE
+==========================================================================
+
+If at any point during startup the following conditions occur, initiate
+EMERGENCY SHUTDOWN (ESD) by pressing ESD button on Panel A or Panel B:
+
+- Fire or gas detector activation (any Zone)
+- Hydrocarbon visible leak (any equipment)
+- Pressure vessel pressure exceeding 110% of design
+- Pump vibration >6.0 mm/s (auto-trip should activate)
+- Bearing temperature >95°C (auto-trip should activate)
+- Any uncontrolled temperature excursion
+
+After ESD activation: Follow SOP-HLD-U2-EMER-001 (Emergency Response Procedure).
+Notify: Plant Head, Safety Officer, and PESO within 4 hours per regulatory requirement.
+
+==========================================================================
+DOCUMENT CONTROL
+==========================================================================
+This document is controlled. Print copies are UNCONTROLLED.
+Current version available on AXIOM DMS: http://dms.axiomhld.internal/sop/ops-001
+For questions or proposed changes: contact V. Singh (Plant Engineer)
+SOP Review Cycle: Annual (next review January 2025)

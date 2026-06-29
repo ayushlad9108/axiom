@@ -1,0 +1,343 @@
+AXIOM PETROCHEMICAL HALDIA UNIT 2
+PLANT EQUIPMENT REGISTER
+Document: ENG-HLD-U2-REG-001
+Revision: 12 | Updated: March 2024
+Maintained By: Engineering Department | Custodian: V. Singh (Plant Engineer)
+Scope: All static and rotating equipment within Unit 2 battery limits
+
+==========================================================================
+SECTION A: CENTRIFUGAL PUMPS (P-101 to P-110)
+==========================================================================
+
+TAG: P-101
+Description: Crude Feed Pump (Primary)
+Service: Crude oil transfer from storage to distillation column C-101
+Manufacturer: KSB Pumpen GmbH
+Model: Etanorm SYT 100-080-250
+Motor: 75 kW, 1485 RPM, ABB (Frame 280M)
+Flow: 185 m³/hr | Head: 95 m | Specific Gravity: 0.86
+Seal: Double Mechanical Seal (John Crane 2800 series)
+Installation Year: 2007 | Last Major Overhaul: September 2022
+Criticality: HIGH | Redundancy: P-102
+Current Status: WARNING — Elevated vibration, seal weeping (see WO-2024-0519)
+
+TAG: P-102
+Description: Crude Feed Pump (Standby / Spare)
+Service: Standby for P-101. Also emergency crude feed.
+Manufacturer: KSB Pumpen GmbH
+Model: Etanorm SYT 100-080-250 (identical to P-101)
+Motor: 75 kW, 1485 RPM, ABB (Frame 280M)
+Installation Year: 2007 | Last Major Overhaul: January 2023
+Criticality: HIGH (Standby) | Hot Standby: YES
+Current Status: OPERATIONAL — Standby ready. Verified operational weekly.
+
+TAG: P-103
+Description: Overhead Product Pump
+Service: Overhead naphtha transfer to product storage
+Manufacturer: Flowserve Corporation
+Model: ERPN 50-200 (API 610 OH2)
+Motor: 22 kW, 2965 RPM
+Flow: 42 m³/hr | Head: 65 m | Specific Gravity: 0.72
+Installation Year: 2008 | Last PM: November 2023
+Criticality: MEDIUM | Redundancy: P-104 (overhead reflux + product duty)
+Current Status: OPERATIONAL
+
+TAG: P-104
+Description: Reflux Pump
+Service: Column overhead reflux
+Manufacturer: Flowserve Corporation
+Model: ERPN 50-200
+Motor: 18.5 kW, 2965 RPM
+Installation Year: 2008 | Last PM: December 2023
+Criticality: MEDIUM | Redundancy: P-103 (shared standby arrangement)
+Current Status: OPERATIONAL
+
+TAG: P-105
+Description: Atmospheric Residue (Bottoms) Pump
+Service: Hot atmospheric residue transfer from C-101 bottoms
+Manufacturer: Sulzer Pumps
+Model: APP 100-200 (High-temperature API 610 OH2)
+Motor: 55 kW, 1485 RPM
+Operating Temperature: 175°C | Flow: 95 m³/hr | Head: 75 m
+Bearing Cooling: Water-cooled bearing housing (mandatory — >150°C service)
+Installation Year: 2009 | Last Major Overhaul: June 2022
+Criticality: HIGH | Redundancy: P-106
+Current Status: OPERATIONAL
+
+TAG: P-106
+Description: Atmospheric Residue Pump (Standby)
+Service: Standby for P-105
+Manufacturer: Sulzer Pumps | Model: APP 100-200
+Installation Year: 2009 | Last PM: March 2024
+Criticality: HIGH (Standby) | Hot Standby: YES
+Current Status: OPERATIONAL — Standby ready
+
+TAG: P-107
+Description: Kerosene Product Pump
+Service: Kerosene side-draw transfer to product treating unit
+Manufacturer: KSB Pumpen GmbH | Model: Etanorm SYT 065-040-200
+Motor: 11 kW, 2965 RPM
+Installation Year: 2011 | Last PM: October 2023
+Criticality: MEDIUM | Redundancy: None (storage available for intermittent ops)
+Current Status: OPERATIONAL
+
+TAG: P-108
+Description: Diesel Product Pump
+Service: Diesel side-draw transfer to storage
+Manufacturer: KSB Pumpen GmbH | Model: Etanorm SYT 065-040-200
+Motor: 15 kW, 2965 RPM
+Installation Year: 2011 | Last PM: October 2023
+Criticality: MEDIUM | Redundancy: P-109 (shared standby)
+Current Status: OPERATIONAL
+
+TAG: P-109
+Description: Diesel/Kerosene Transfer Pump (Multi-service Standby)
+Service: Standby duty for P-107 and P-108
+Manufacturer: KSB Pumpen GmbH | Model: Etanorm SYT 065-040-200
+Installation Year: 2014 | Last PM: January 2024
+Criticality: MEDIUM (Standby)
+Current Status: OPERATIONAL — Standby ready
+
+TAG: P-110
+Description: Chemical Injection Pump (Corrosion Inhibitor)
+Service: Corrosion inhibitor injection to crude column overhead line
+Manufacturer: Prominent GmbH | Type: Metering pump (diaphragm)
+Motor: 0.75 kW | Flow: 0–8 L/hr (adjustable)
+Installation Year: 2016 | Last PM: February 2024
+Criticality: MEDIUM (affects corrosion protection for HE-201 to HE-203)
+Current Status: OPERATIONAL
+
+==========================================================================
+SECTION B: HEAT EXCHANGERS (HE-201 to HE-205)
+==========================================================================
+
+TAG: HE-201
+Description: Overhead Condenser
+Service: Overhead vapor condensing (Naphtha/gas mixture cooling)
+Manufacturer: Thermax India Ltd.
+Type: Shell & Tube, BEM, horizontal
+Shell: Naphtha vapor (condensing) | Tube: Cooling water
+Design Pressure (Shell): 6 bar(g) | Design Pressure (Tube): 6 bar(g)
+Design Temperature: 95°C | Surface Area: 285 m²
+Installation Year: 2008 | Last Cleaning: August 2023
+Criticality: HIGH
+Current Status: OPERATIONAL. Last inspection: satisfactory.
+Note: New tube bundle installed after 2021 failure (INC-2021-008).
+  Bundle installed: September 2021. Current bundle age: 2.5 years.
+
+TAG: HE-202
+Description: Reflux Cooler
+Service: Overhead product cooler to storage temperature
+Manufacturer: Alfa Laval India | Type: Plate Heat Exchanger (PHE)
+Service: Naphtha product / Cooling water
+Design Pressure: 10 bar(g) | Design Temperature: 100°C
+Installation Year: 2014 | Last Cleaning: March 2023
+Criticality: MEDIUM
+Current Status: OPERATIONAL
+
+TAG: HE-203
+Description: Crude Preheat Exchanger
+Service: Crude oil preheat using hot condensate
+Manufacturer: Thermax India Ltd. | Type: Shell & Tube, BEM
+Shell: Crude oil | Tube: Hot condensate
+Design Pressure (Shell): 15 bar(g) | Design Pressure (Tube): 22 bar(g)
+Design Temperature: 220°C | Surface Area: 485 m²
+Installation Year: 2009 | Last Cleaning: May 2022
+Criticality: HIGH
+Current Status: WARNING — Fouling detected. dP elevated at 0.80 bar
+  (baseline 0.40 bar). HTC reduced 12%. See INS-2024-Q1-HE203.
+
+TAG: HE-204
+Description: Compressor Inter-stage Cooler
+Service: C-401/C-402 gas cooling between compression stages
+Manufacturer: Kelvion Thermal Solutions | Type: Shell & Tube, BEU
+Shell: Compressed gas | Tube: Cooling water
+Design Pressure (Shell): 25 bar(g) | Surface Area: 45 m²
+Installation Year: 2009 | Last Cleaning: November 2023 (annual PM per
+  updated schedule post INC-2022-009)
+Criticality: HIGH (serves both C-401 and C-402)
+Current Status: OPERATIONAL
+
+TAG: HE-205
+Description: Kerosene Rundown Cooler
+Service: Kerosene side-draw cooling before storage
+Manufacturer: Alfa Laval India | Type: Plate Heat Exchanger (PHE)
+Design Pressure: 12 bar(g) | Design Temperature: 130°C
+Installation Year: 2011 | Last Cleaning: July 2023
+Criticality: MEDIUM | Current Status: OPERATIONAL
+
+==========================================================================
+SECTION C: PRESSURE VESSELS (V-301 to V-305)
+==========================================================================
+
+TAG: V-301
+Description: Feed Surge Drum
+Service: Crude oil feed surge buffer (atmospheric storage inlet)
+Manufacturer: ISGEC Heavy Engineering
+Design Pressure: 8.5 bar(g) | Design Temperature: 120°C | Volume: 12 m³
+Material: SA-516 Grade 70 | Wall Thickness (design): 12 mm
+Year of Installation: 2008
+PESO Registration: WB-PV-2008-1142 | Certificate Valid: August 2025
+Last UT Survey: November 2023 | Min Thickness Found: 11.2 mm (SAFE)
+PSV Certification: March/April 2023 | Status: COMPLIANT
+
+TAG: V-302
+Description: Reflux Accumulator
+Service: Overhead condensate accumulation and reflux drum
+Manufacturer: ISGEC Heavy Engineering
+Design Pressure: 12.0 bar(g) | Design Temperature: 180°C | Volume: 8.5 m³
+Material: SA-516 Grade 70 + SS-316L internal lining
+Year of Installation: 2008
+PESO Registration: WB-PV-2008-1143 | Certificate Valid: August 2025
+Last UT Survey: September 2023 | Min Thickness: 13.8 mm (SAFE — monitor)
+PSV (PSV-302): Last Certified December 2021 — EXPIRED. OVERDUE 3 MONTHS.
+Status: NON-COMPLIANT (PSV) — See NC-2024-V302-001
+
+TAG: V-303
+Description: Crude Flash Drum
+Service: Crude oil flash separation before distillation
+Manufacturer: Larsen & Toubro (Heavy Engineering Division)
+Design Pressure: 6.5 bar(g) | Design Temperature: 95°C | Volume: 18 m³
+Material: SA-516 Grade 60
+Year of Installation: 2011
+PESO Registration: WB-PV-2011-0822
+Last UT Survey: August 2023 | Min Thickness: 9.2 mm (SAFE)
+PSV Certification: June/July 2022 | Due: June/July 2024 — PLAN AHEAD
+Status: COMPLIANT (PSV due in 3 months — schedule testing)
+
+TAG: V-304
+Description: Product Storage Buffer
+Service: Naphtha/light product buffer between unit and storage
+Manufacturer: Larsen & Toubro (Heavy Engineering Division)
+Design Pressure: 5.0 bar(g) | Design Temperature: 75°C | Volume: 35 m³
+Material: SA-516 Grade 60
+Year of Installation: 2014
+PESO Registration: WB-PV-2014-0156
+Last UT Survey: MARCH 2021 — 3 YEARS OVERDUE
+PSV (PSV-304): Last Certified January 2023 | Due: January 2025 (OK)
+Status: NON-COMPLIANT (UT Survey) — See NC-2024-V304-001
+RISK: Unknown current wall thickness — potential safety risk
+
+TAG: V-305
+Description: Atmospheric Slops Drum
+Service: Collection of slop streams from unit drain systems
+Manufacturer: Larsen & Toubro (Heavy Engineering Division)
+Design Pressure: 3.5 bar(g) | Design Temperature: 65°C | Volume: 22 m³
+Material: SA-516 Grade 55
+Year of Installation: 2014
+PESO Registration: WB-PV-2014-0157
+Last UT Survey: JUNE 2021 — 2 YEARS 9 MONTHS OVERDUE
+PSV (PSV-305): Last Certified October 2022 | Due: October 2024 (OK)
+Status: NON-COMPLIANT (UT Survey) — See NC-2024-V305-001
+RISK: Corrosive slops service — elevated corrosion risk without current data
+
+==========================================================================
+SECTION D: COMPRESSORS (C-401, C-402)
+==========================================================================
+
+TAG: C-401
+Description: Overhead Gas Compressor (Duty)
+Service: Overhead gas compression for fuel gas header and LPG recovery
+Manufacturer: Dresser-Rand (Siemens Energy)
+Type: Reciprocating, 2-stage | Capacity: 4,200 Nm³/hr
+Motor: 355 kW, 1485 RPM, Siemens
+Design Suction: 1.8 bar(g), 38°C | Design Discharge: 22 bar(g)
+Year of Installation: 2009 | Last Major Overhaul: March 2021
+Criticality: HIGH | Redundancy: C-402
+Last Incident: September 2022 (INC-2022-009) — high suction temperature
+Current Status: OPERATIONAL. Post-incident corrective actions complete.
+
+TAG: C-402
+Description: Overhead Gas Compressor (Standby)
+Service: Standby for C-401
+Manufacturer: Dresser-Rand (Siemens Energy)
+Type: Reciprocating, 2-stage (identical to C-401)
+Motor: 355 kW, 1485 RPM, Siemens
+Year of Installation: 2009 | Last Major Overhaul: June 2022
+Criticality: HIGH (Standby) | Hot Standby: YES
+Current Status: OPERATIONAL — Weekly start test protocol in place.
+
+==========================================================================
+SECTION E: FLOW TRANSMITTERS (FT-501 to FT-520)
+==========================================================================
+
+TAG: FT-501 | Description: Crude Feed Flow (to C-101)
+Type: Coriolis mass flow | Manufacturer: Emerson (Micro Motion)
+Range: 0–250 m³/hr | Installation: 2008 | Last Calibration: Dec-2023
+
+TAG: FT-502 | Description: Overhead Product Flow
+Type: Vortex flow | Manufacturer: Yokogawa
+Range: 0–80 m³/hr | Installation: 2008 | Last Calibration: Jan-2024
+
+TAG: FT-503 | Description: Reflux Flow
+Type: Orifice plate + DP transmitter | Manufacturer: Honeywell
+Range: 0–60 m³/hr | Installation: 2008 | Last Calibration: Jan-2024
+
+TAG: FT-504 | Description: Kerosene Side-draw Flow
+Type: Orifice plate + DP | Range: 0–30 m³/hr | Last Calibration: Oct-2023
+
+TAG: FT-505 | Description: Diesel Side-draw Flow
+Type: Orifice plate + DP | Range: 0–45 m³/hr | Last Calibration: Oct-2023
+
+TAG: FT-506 | Description: Bottoms (Atmospheric Residue) Flow
+Type: Magnetic flow | Manufacturer: ABB | Range: 0–120 m³/hr
+Installation: 2009 | Last Calibration: Feb-2024
+
+TAG: FT-507 | Description: Overhead Gas Compressor Suction Flow (C-401)
+Type: Orifice + DP | Range: 0–5,000 Nm³/hr | Last Calibration: Mar-2024
+
+TAG: FT-508 | Description: Overhead Gas Compressor Suction Flow (C-402)
+Type: Orifice + DP | Range: 0–5,000 Nm³/hr | Last Calibration: Mar-2024
+
+TAG: FT-509 | Description: Cooling Water to HE-201 Flow
+Type: Turbine flow meter | Range: 0–180 m³/hr | Last Calibration: Sep-2023
+
+TAG: FT-510 | Description: Cooling Water to HE-204 Flow
+Type: Turbine flow meter | Range: 0–45 m³/hr | Last Calibration: Sep-2023
+
+TAG: FT-511 | Description: Condensate Recovery Header Flow
+Type: Vortex | Range: 0–25 m³/hr | Last Calibration: Nov-2023
+
+TAG: FT-512 | Description: Chemical Injection (P-110) — Inhibitor Dosing
+Type: Coriolis (micro) | Range: 0–10 L/hr | Last Calibration: Feb-2024
+
+TAG: FT-513 | Description: Crude to HE-203 Shell Side Flow
+Type: Orifice + DP | Range: 0–220 m³/hr | Last Calibration: Jan-2024
+
+TAG: FT-514 | Description: Steam to Reboiler E-101 Flow
+Type: Vortex (steam service) | Range: 0–8,000 kg/hr | Last Calibration: Dec-2023
+
+TAG: FT-515 | Description: Flare Header Flow (Totaliser)
+Type: Thermal mass | Manufacturer: Sierra Instruments
+Range: 0–50,000 Nm³/hr | Last Calibration: Jun-2023
+Note: Environmental Clearance EC-2019-HLD-042 requires quarterly review
+of flare gas totals for emission compliance reporting.
+
+TAG: FT-516 | Description: Fuel Gas Header (to Furnace)
+Type: Orifice + DP | Range: 0–3,500 Nm³/hr | Last Calibration: Dec-2023
+
+TAG: FT-517 | Description: LPG Recovery Flow
+Type: Coriolis | Range: 0–15 m³/hr | Last Calibration: Mar-2024
+
+TAG: FT-518 | Description: Water Wash Injection Flow (Overhead System)
+Type: Magnetic | Range: 0–5 m³/hr | Last Calibration: Oct-2023
+
+TAG: FT-519 | Description: P-101 Recirculation Flow (min-flow bypass)
+Type: Orifice + DP | Range: 0–40 m³/hr | Last Calibration: Jan-2024
+
+TAG: FT-520 | Description: P-105 Recirculation Flow (min-flow bypass)
+Type: Orifice + DP | Range: 0–25 m³/hr | Last Calibration: Jan-2024
+
+==========================================================================
+EQUIPMENT REGISTER NOTES
+==========================================================================
+1. This register is updated quarterly. Equipment status reflects last
+   known condition as of update date (March 2024).
+2. For current equipment status, consult CMMS (Maximo) system.
+3. All equipment criticality ratings per AXIOM Asset Criticality Assessment
+   Procedure ENG-HLD-PROC-ACR-001 Rev.2.
+4. Criticality HIGH: Failure causes unit shutdown or major safety risk.
+   Criticality MEDIUM: Failure causes production degradation.
+   Criticality LOW: Failure causes minor inconvenience.
+5. For equipment modifications or additions, raise Engineering Change
+   Request (ECR) per procedure ENG-HLD-PROC-ECR-003.

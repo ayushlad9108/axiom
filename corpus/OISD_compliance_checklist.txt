@@ -1,0 +1,262 @@
+AXIOM PETROCHEMICAL HALDIA UNIT 2
+OISD-STD-116 COMPLIANCE CHECKLIST — PRESSURE VESSELS
+Audit Period: Q1 2024 (January–March 2024)
+Auditor: P. Ghosh (Safety Officer) + External Auditor: M. Sharma (OISD Empanelled)
+Scope: Pressure Vessels V-301 through V-305
+Standard: OISD-STD-116 (Oil Industry Safety Directorate — Pressure Vessel Standard)
+Reference: Factory Act 1948 — Section 31 (Pressure Vessel Examination)
+
+==========================================================================
+EXECUTIVE SUMMARY
+==========================================================================
+Overall Compliance Score: 71% (Target: 100%)
+Critical Non-Conformances: 3
+Major Non-Conformances: 5
+Minor Observations: 8
+
+CRITICAL FINDING: Two vessels (V-304, V-305) have thickness monitoring
+records more than 2 years old — OISD-STD-116 mandates annual ultrasonic
+thickness monitoring. Immediate action required.
+
+CRITICAL FINDING: V-302 Pressure Safety Valve (PSV) certification is
+overdue by 3 months. Operation with uncertified PSV may constitute
+violation of Factory Act Section 31.
+
+==========================================================================
+VESSEL: V-301 (Feed Surge Drum)
+Design Pressure: 8.5 bar(g) | Design Temp: 120°C | Volume: 12 m³
+Year of Installation: 2008 | Material: SA-516 Gr.70
+==========================================================================
+
+CHECKLIST ITEM 1: Annual Ultrasonic Thickness Monitoring
+OISD-STD-116 Clause 5.3.1: UT thickness survey required annually for
+vessels in hydrocarbon service with potential for internal corrosion.
+Status: COMPLIANT
+Last UT Survey: November 2023
+Results: Min thickness recorded 11.2 mm (Design: 12 mm, Minimum Allowable:
+9.6 mm per API 579 FFS calculation). Corrosion rate: 0.08 mm/year.
+Remaining life: >18 years at current corrosion rate.
+Next Due: November 2024
+
+CHECKLIST ITEM 2: Pressure Safety Valve Certification
+OISD-STD-116 Clause 6.2 / Factory Act Section 31:
+PSV must be bench-tested and certified by competent person every 2 years.
+Status: COMPLIANT
+PSV Tag: PSV-301A, PSV-301B (dual PSV configuration)
+Last Certification: March 2023 (PSV-301A), April 2023 (PSV-301B)
+Certifying Authority: PESO Empanelled Inspector — R. Mehta
+Next Due: March 2025 (PSV-301A), April 2025 (PSV-301B)
+Set Pressure: 9.5 bar(g) — verified correct
+
+CHECKLIST ITEM 3: Visual External Inspection
+Status: COMPLIANT
+Inspection Date: January 2024
+Findings: Paint 80% intact. Minor surface rust on two support clips —
+non-structural. Recommended: spot painting at next opportunity.
+Insulation: Satisfactory. Nozzle flanges: No leaks observed.
+
+CHECKLIST ITEM 4: Nameplate and Registration
+Status: COMPLIANT
+Registration No.: WB-PV-2008-1142 (West Bengal Factories Inspectorate)
+Certificate valid until: August 2025 (renewed January 2024)
+
+OVERALL V-301 STATUS: COMPLIANT ✓
+
+==========================================================================
+VESSEL: V-302 (Reflux Accumulator)
+Design Pressure: 12.0 bar(g) | Design Temp: 180°C | Volume: 8.5 m³
+Year of Installation: 2008 | Material: SA-516 Gr.70 + SS-316L Lining
+==========================================================================
+
+CHECKLIST ITEM 1: Annual Ultrasonic Thickness Monitoring
+Status: COMPLIANT
+Last UT Survey: September 2023
+Min thickness: 13.8 mm (Design: 16 mm, MAT: 12.8 mm). Within limits.
+Corrosion rate: 0.11 mm/year (slightly elevated — monitor closely).
+Note: Higher corrosion rate attributed to HCl traces in reflux stream.
+Recommendation: Increase UT frequency to 6-monthly given elevated rate.
+Next Due: September 2024
+
+CHECKLIST ITEM 2: Pressure Safety Valve Certification *** NON-CONFORMANCE ***
+OISD-STD-116 Clause 6.2 / Factory Act Section 31:
+PSV Tag: PSV-302 (single PSV — note: dual PSV recommended per OISD Clause 6.4
+for vessels >10 bar design pressure)
+Last PSV Certification: December 2021
+CERTIFICATION OVERDUE BY: 3 MONTHS (as of Q1 2024 audit)
+Required Frequency: Every 24 months per OISD-STD-116 Clause 6.2
+Certificate Expiry: December 2023 — EXPIRED
+
+NON-CONFORMANCE RAISED: NC-2024-V302-001
+Severity: CRITICAL
+Description: PSV-302 certification has lapsed. Vessel is currently
+operating with an uncertified pressure safety valve. This constitutes
+a potential violation of Factory Act Section 31, which requires all
+pressure vessels to have certified pressure-relieving devices.
+
+Risk: If pressure excursion occurs, PSV may not lift at correct set
+pressure due to seat fouling or spring fatigue (not verified since 2021).
+Immediate Action Required: Schedule PSV bench test and recertification
+within 30 days. If PSV cannot be recertified within 30 days, consider
+temporary de-rating of operating pressure or shutdown of V-302.
+
+CHECKLIST ITEM 3: Visual External Inspection
+Status: SATISFACTORY with minor observations
+Inspection Date: February 2024
+Findings: Surface corrosion noted on one nozzle (N-4, 2" drain nozzle).
+WO raised for inspection of nozzle wall thickness (WO-2024-0228).
+Insulation: 75% intact — requires partial replacement.
+
+CHECKLIST ITEM 4: Dual PSV Recommendation
+Status: OBSERVATION (not non-conformance)
+OISD-STD-116 Clause 6.4 recommends dual PSV with isolation valve train
+for vessels >10 bar where continuous operation is required.
+Current configuration: Single PSV. Recommend upgrading to dual PSV during
+next shutdown. This also mitigates risk of operating during PSV servicing.
+
+OVERALL V-302 STATUS: NON-COMPLIANT — CRITICAL ACTION REQUIRED ✗
+
+==========================================================================
+VESSEL: V-303 (Crude Flash Drum)
+Design Pressure: 6.5 bar(g) | Design Temp: 95°C | Volume: 18 m³
+Year of Installation: 2011 | Material: SA-516 Gr.60
+==========================================================================
+
+CHECKLIST ITEM 1: Annual Ultrasonic Thickness Monitoring
+Status: COMPLIANT
+Last UT Survey: August 2023
+Min thickness: 9.2 mm (Design: 10 mm, MAT: 8.0 mm). Adequate margin.
+Corrosion rate: 0.07 mm/year. Estimated remaining life: >15 years.
+Next Due: August 2024
+
+CHECKLIST ITEM 2: Pressure Safety Valve Certification
+Status: COMPLIANT
+PSV Tags: PSV-303A, PSV-303B (dual configuration — compliant with Clause 6.4)
+Last Certification: June 2022 (PSV-303A), July 2022 (PSV-303B)
+Next Due: June 2024 (PSV-303A) — DUE WITHIN 3 MONTHS — PLAN AHEAD
+Next Due: July 2024 (PSV-303B)
+Action: Schedule bench testing no later than May 2024.
+
+CHECKLIST ITEM 3: Visual External Inspection
+Status: COMPLIANT. No issues noted.
+
+OVERALL V-303 STATUS: COMPLIANT — NOTE: PSV due in 3 months ✓
+
+==========================================================================
+VESSEL: V-304 (Product Storage Buffer)
+Design Pressure: 5.0 bar(g) | Design Temp: 75°C | Volume: 35 m³
+Year of Installation: 2014 | Material: SA-516 Gr.60
+==========================================================================
+
+CHECKLIST ITEM 1: Annual Ultrasonic Thickness Monitoring *** NON-CONFORMANCE ***
+OISD-STD-116 Clause 5.3.1: Annual UT thickness monitoring mandatory.
+Last UT Survey: MARCH 2021 (3 YEARS AGO)
+Status: NON-COMPLIANT — OVERDUE BY 2 YEARS
+
+NON-CONFORMANCE RAISED: NC-2024-V304-001
+Severity: CRITICAL
+Description: V-304 has not had ultrasonic thickness monitoring since
+March 2021 — over 3 years ago. OISD-STD-116 requires annual surveys.
+The vessel is in light naphtha service, which carries moderate internal
+corrosion potential.
+
+Risk Assessment: Without current UT data, the remaining wall thickness
+and corrosion rate cannot be confirmed. If corrosion has accelerated
+(e.g., due to water ingress or sulphur compounds), minimum allowable
+thickness may have been breached without knowledge.
+
+Mandatory Action: Conduct emergency UT survey within 30 days.
+If thickness measurements show accelerated corrosion (>0.2 mm/year),
+vessel must be taken out of service for full inspection and fitness-
+for-service (FFS) assessment per API 579.
+
+CHECKLIST ITEM 2: Pressure Safety Valve Certification
+Status: PARTIALLY COMPLIANT
+PSV Tag: PSV-304
+Last Certification: January 2023
+Next Due: January 2025 — within compliance period.
+Minor Observation: PSV test record shows set pressure verified at 5.4 bar
+vs design set pressure of 5.0 bar — deviation of 0.4 bar. Acceptable
+per ASME Code tolerance (±3%) but should be re-verified at next test.
+
+CHECKLIST ITEM 3: Visual External Inspection
+Status: COMPLIANT. No structural concerns. Minor insulation damage.
+
+OVERALL V-304 STATUS: NON-COMPLIANT — CRITICAL ACTION REQUIRED ✗
+
+==========================================================================
+VESSEL: V-305 (Atmospheric Slops Drum)
+Design Pressure: 3.5 bar(g) | Design Temp: 65°C | Volume: 22 m³
+Year of Installation: 2014 | Material: SA-516 Gr.55
+==========================================================================
+
+CHECKLIST ITEM 1: Annual Ultrasonic Thickness Monitoring *** NON-CONFORMANCE ***
+OISD-STD-116 Clause 5.3.1: Annual UT thickness monitoring mandatory.
+Last UT Survey: JUNE 2021 (2 YEARS 9 MONTHS AGO)
+Status: NON-COMPLIANT — OVERDUE BY APPROXIMATELY 2 YEARS
+
+NON-CONFORMANCE RAISED: NC-2024-V305-001
+Severity: CRITICAL
+Description: V-305 (Atmospheric Slops Drum) last had UT survey in June
+2021. The vessel receives contaminated hydrocarbons and slop streams
+including potential water, acids, and H₂S traces. This service creates
+elevated corrosion risk, making annual UT surveys especially important.
+
+V-304 and V-305 were installed together in the 2014 expansion. Both
+missed the 2022 and 2023 annual UT surveys. Root cause appears to be
+an oversight in the Preventive Maintenance (PM) schedule — these vessels
+were not entered into the CMMS (Maximo) annual PM plan.
+
+Risk Assessment: HIGH — due to corrosive nature of slops service.
+Mandatory Action: UT survey within 14 days (higher priority than V-304
+given more corrosive service).
+
+CHECKLIST ITEM 2: Pressure Safety Valve Certification
+Status: COMPLIANT
+PSV Tag: PSV-305
+Last Certification: October 2022
+Next Due: October 2024 — within compliance period.
+
+CHECKLIST ITEM 3: Visual External Inspection
+Inspection Date: March 2024
+Status: MINOR CONCERNS
+Findings: Base plate shows surface corrosion (probable external moisture
+ingress from drainage area). Two anchor bolts showing rust streaks.
+WO raised: WO-2024-0315 — inspect anchor bolts and base plate condition.
+
+OVERALL V-305 STATUS: NON-COMPLIANT — CRITICAL ACTION REQUIRED ✗
+
+==========================================================================
+COMPLIANCE ACTION PLAN SUMMARY
+==========================================================================
+
+PRIORITY 1 — IMMEDIATE (Within 14 days):
+[1] V-305: Conduct UT thickness survey (corrosive service — highest risk)
+    Owner: Inspection Department | Target: 05-April-2024
+
+PRIORITY 2 — URGENT (Within 30 days):
+[2] V-302: Recertify PSV-302 (Factory Act compliance at risk)
+    Owner: Maintenance + PESO Inspector | Target: 15-April-2024
+[3] V-304: Conduct UT thickness survey
+    Owner: Inspection Department | Target: 15-April-2024
+
+PRIORITY 3 — SHORT-TERM (Within 90 days):
+[4] V-302: Evaluate upgrade to dual PSV configuration
+    Owner: Engineering | Target: June 2024
+[5] V-303: Schedule PSV-303A/B bench testing (due June/July 2024)
+    Owner: Maintenance | Target: May 2024
+[6] CMMS Audit: Verify all pressure vessels are in annual PM plan
+    Owner: Maintenance Planning | Target: April 2024
+[7] V-304: Resolve PSV set pressure deviation at next certification
+    Owner: Maintenance | Target: January 2025
+
+REGULATORY RISK STATEMENT:
+Operations with V-302 PSV certification lapsed and V-304/V-305 without
+current UT surveys creates potential liability under Factory Act Section 31
+and OISD-STD-116. The Chief Inspector of Factories and OISD Regional
+Office Kolkata should be notified of corrective actions being taken.
+Failure to comply within the above timelines should be escalated to
+Plant Head and Legal department.
+
+Audit Signed: P. Ghosh (Safety Officer) | M. Sharma (OISD Empanelled Auditor)
+Date: 28-March-2024
+Next Full Audit: Q1-2025

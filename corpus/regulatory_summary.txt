@@ -1,0 +1,268 @@
+AXIOM PETROCHEMICAL HALDIA UNIT 2
+REGULATORY COMPLIANCE SUMMARY
+Document: HSE-HLD-U2-REG-SUMMARY-2024
+Period: Q1 2024 (January–March 2024)
+Prepared By: P. Ghosh (Safety Officer)
+Reviewed By: N. Roy (Safety Manager)
+Next Update: Q2 2024 (June 2024)
+
+==========================================================================
+1. APPLICABLE REGULATORY FRAMEWORK
+==========================================================================
+
+AXIOM Petrochemical Haldia Unit 2 is subject to the following primary
+regulations, standards, and clearances. Compliance status is updated
+quarterly based on audit findings and self-assessment.
+
+==========================================================================
+2. OISD-STD-116: INSPECTION OF IN-SERVICE PRESSURE VESSELS
+   (OIL INDUSTRY SAFETY DIRECTORATE — STANDARD 116)
+==========================================================================
+
+SCOPE: All pressure vessels in hydrocarbon service — V-301 to V-305.
+AUTHORITY: Oil Industry Safety Directorate (OISD), Ministry of Petroleum
+and Natural Gas, Government of India.
+ENFORCEMENT: OISD field inspections (scheduled and surprise) + self-assessment.
+
+KEY REQUIREMENTS:
+1. Annual ultrasonic thickness survey for all pressure vessels in
+   hydrocarbon service (Clause 5.3.1).
+2. Pressure Safety Valve bench testing and certification every 24 months
+   by PESO-empanelled inspector (Clause 6.2).
+3. External visual inspection annually (Clause 5.2).
+4. Fitness-for-service (FFS) assessment for vessels showing >0.2 mm/year
+   corrosion rate (Clause 5.4 — API 579 method).
+5. Dual PSV configuration for vessels >10 bar design pressure with
+   continuous operation requirement (Clause 6.4).
+6. All inspection records to be maintained for minimum 10 years.
+7. Thickness monitoring records to be available for OISD inspection
+   on demand.
+
+CURRENT COMPLIANCE STATUS (Q1 2024):
+
+V-301 (Feed Surge Drum):       COMPLIANT ✓
+V-302 (Reflux Accumulator):    NON-COMPLIANT ✗ (PSV-302 certification expired)
+V-303 (Flash Drum):            COMPLIANT ✓ (PSV due in 3 months — plan ahead)
+V-304 (Product Buffer):        NON-COMPLIANT ✗ (UT survey 3 years overdue)
+V-305 (Slops Drum):            NON-COMPLIANT ✗ (UT survey 2y9m overdue)
+
+OVERALL OISD-STD-116 COMPLIANCE: 40% (2 of 5 vessels fully compliant)
+STATUS: CRITICAL — Three non-conformances require urgent action.
+
+ACTION REQUIRED:
+- V-302: PSV recertification within 30 days.
+- V-304, V-305: UT thickness surveys within 14–30 days.
+- CMMS audit to prevent recurrence of PM schedule gaps.
+
+RISK OF NON-COMPLIANCE: OISD can impose show-cause notices, recommend
+shutdown of non-compliant equipment to Chief Inspector of Factories.
+Repeated non-compliance can result in withdrawal of OISD compliance
+certificate (required for insurance and banking covenants).
+
+==========================================================================
+3. OISD-STD-118: SAFETY REQUIREMENTS FOR ROTARY EQUIPMENT
+   (OIL INDUSTRY SAFETY DIRECTORATE — STANDARD 118)
+==========================================================================
+
+SCOPE: All rotary equipment — pumps P-101 to P-110, compressors C-401/C-402.
+AUTHORITY: Oil Industry Safety Directorate (OISD).
+
+KEY REQUIREMENTS:
+1. Vibration monitoring per ISO 10816 at maximum monthly intervals (Clause 4.2).
+2. Bearing temperature monitoring — recorded at each monthly survey.
+3. Standby equipment: confirmed operational status monthly (Clause 5.3).
+4. Mechanical seal inspection per OEM schedule for hydrocarbon service pumps.
+5. Post-maintenance restart monitoring for minimum 4 hours (Clause 7.4).
+6. Operating limits per OEM manual must not be exceeded without engineering
+   review and documented justification.
+7. All condition monitoring records to be maintained in CMMS.
+
+CURRENT COMPLIANCE STATUS (Q1 2024):
+
+P-101 (Crude Feed Pump):       WARNING ⚠ (Vibration 3.8 mm/s > OEM 2.8 mm/s
+                                limit; seal weeping; WO in progress)
+P-102 (Standby):               COMPLIANT ✓ (verified operational)
+P-103, P-104, P-105, P-106:    COMPLIANT ✓
+P-107, P-108, P-109, P-110:    COMPLIANT ✓
+C-401 (Compressor):            COMPLIANT ✓ (post-incident monitoring active)
+C-402 (Compressor Standby):    COMPLIANT ✓ (weekly start test in place)
+
+OVERALL OISD-STD-118 COMPLIANCE: 92% (one active warning on P-101)
+STATUS: WARNING — P-101 requires urgent maintenance action per active WOs.
+
+==========================================================================
+4. FACTORY ACT 1948 — SECTION 31 (PRESSURE PLANT EXAMINATION)
+   AND ASSOCIATED STATE RULES
+==========================================================================
+
+AUTHORITY: Chief Inspector of Factories, West Bengal.
+REFERENCE: Factory Act 1948, Section 31 + West Bengal Factories Rules 1958.
+
+KEY REQUIREMENTS:
+1. Every pressure vessel must be examined by a competent person (PESO
+   certificated) at intervals not exceeding 26 months (Rule 52, WB Factories Rules).
+2. Written report of examination to be maintained (Form 10 — Certificate of
+   Examination of Pressure Vessels).
+3. Vessel must not be used unless a valid certificate of examination is
+   in force.
+4. CRITICAL: Section 31(1) — "No pressure vessel shall be taken into use
+   or continue in use unless examined as prescribed." Operating V-302 with
+   expired PSV certification may constitute operating an inadequately
+   protected pressure vessel.
+5. Any incident involving pressure vessel failure must be reported to
+   Chief Inspector within 24 hours (Section 88 — Notice of Accidents).
+
+CURRENT COMPLIANCE STATUS (Q1 2024):
+
+Vessel Examination Certificates:
+- V-301: Certificate valid August 2025 (PESO renewal January 2024) ✓
+- V-302: Certificate valid August 2025; however PSV-302 expired — ⚠
+  The vessel examination certificate is valid, but PSV-302 certification
+  lapse creates a potential Section 31 compliance gap.
+- V-303: Certificate valid (PESO renewal expected mid-2024) ✓
+- V-304: Certificate pending renewal — UT survey required first ✗
+- V-305: Certificate pending renewal — UT survey required first ✗
+
+REGULATORY RISK STATEMENT (V-304, V-305):
+If current UT data is not available and PESO renewal is overdue, the
+Chief Inspector of Factories may require equipment to be shut down
+until certification is restored. This would constitute an unplanned
+production shutdown with significant commercial impact.
+
+==========================================================================
+5. PESO (PETROLEUM AND EXPLOSIVES SAFETY ORGANISATION)
+   PRESSURE VESSEL CERTIFICATION
+==========================================================================
+
+AUTHORITY: PESO, Directorate General (Controller of Explosives), Nagpur.
+SCOPE: All pressure vessels in hydrocarbon / petroleum service.
+
+KEY REQUIREMENTS:
+1. PESO certification required for all pressure vessels in petroleum
+   refineries and petrochemical plants.
+2. Renewal every 2 years by PESO empanelled inspector.
+3. Inspection includes: document review, external visual, thickness
+   survey review, PSV certification verification, operating parameters
+   review.
+4. Certificate must be displayed on vessel (plate) and original filed
+   with Chief Inspector of Factories.
+
+CURRENT STATUS:
+- V-301: PESO Cert valid August 2025 ✓
+- V-302: PESO Cert valid August 2025 ✓ (PSV issue separate compliance concern)
+- V-303: PESO Cert — to be verified (may require renewal 2024)
+- V-304: PESO Cert — RENEWAL REQUIRED (UT survey prerequisite for renewal) ✗
+- V-305: PESO Cert — RENEWAL REQUIRED (UT survey prerequisite for renewal) ✗
+
+Note: PESO renewal for V-304 and V-305 cannot proceed without current
+UT survey data. Catch-22: certificates require UT data, UT not done.
+Immediate UT surveys (Action Plan Section 6 of OISD Checklist) will
+unblock the certification renewal for both vessels.
+
+==========================================================================
+6. ENVIRONMENTAL CLEARANCE EC-2019-HLD-042
+   (MINISTRY OF ENVIRONMENT, FOREST AND CLIMATE CHANGE — MoEFCC)
+==========================================================================
+
+REFERENCE: Environmental Clearance No. EC-2019-HLD-042
+Issuing Authority: State Environment Impact Assessment Authority (SEIAA),
+West Bengal, under MoEFCC.
+Valid: EC-2019-HLD-042 granted November 2019. Valid until November 2029
+(10-year clearance for greenfield expansion — Unit 2).
+
+COMPLIANCE CONDITIONS (Selected Key Conditions):
+
+Condition EC-C1 (Stack Emissions):
+All stack emissions to comply with MoEFCC/CPCB standards:
+SO₂ < 500 mg/Nm³, NOₓ < 350 mg/Nm³, PM < 50 mg/Nm³
+MONITORING: Continuous online stack monitoring (FT-515 + CEMS)
+REPORTING: Quarterly reports to SEIAA West Bengal + WBPCB (West Bengal
+Pollution Control Board). Submit by 15th of month following quarter end.
+CURRENT STATUS: Q4-2023 report submitted January 2024 ✓
+Q1-2024 report due April 2024 — currently being prepared.
+
+Condition EC-C2 (Flaring):
+Emergency flaring events exceeding 1 hour to be reported to WBPCB
+within 24 hours. Flaring minimisation plan to be updated annually.
+CURRENT STATUS: C-401 incident September 2022 reported (WB-CPCB-2022-HLD-09).
+Annual flare minimisation plan submitted December 2023 ✓.
+
+Condition EC-C3 (Water Discharge):
+Process wastewater to comply: pH 6.5–8.5, Oil & Grease <10 mg/L,
+BOD <30 mg/L, COD <250 mg/L before discharge to ETP.
+MONITORING: Daily sampling of wastewater streams. Monthly analysis by
+NABL-accredited laboratory. Quarterly report to WBPCB.
+CURRENT STATUS: Q3-2023 report compliant ✓. Q4-2023 in review.
+
+Condition EC-C4 (Green Belt):
+33% of allocated land to be maintained as green belt.
+CURRENT STATUS: Compliant — 38% green belt maintained. Annual tree
+count survey completed February 2024.
+
+OVERALL EC COMPLIANCE: COMPLIANT — reports current ✓
+
+==========================================================================
+7. OTHER APPLICABLE STANDARDS AND COMPLIANCE SUMMARY
+==========================================================================
+
+STATUTORY INSTRUMENT: Petroleum Rules 2002 (under Petroleum Act 1934)
+AUTHORITY: PESO
+SCOPE: Storage, handling, and transfer of petroleum
+COMPLIANCE: Annual review conducted. License current to December 2024.
+Status: COMPLIANT ✓
+
+STATUTORY INSTRUMENT: Environment Protection Act 1986 + Hazardous and
+Other Wastes (Management and Transboundary Movement) Rules 2016
+SCOPE: Hazardous waste management (spent catalyst, oily sludge, etc.)
+COMPLIANCE: Manifests current. Authorised disposal vendor contract active.
+Status: COMPLIANT ✓
+
+STANDARD: ISO 9001:2015 (Quality Management System)
+Certification Body: Bureau Veritas India
+Certificate Valid: March 2026 (last surveillance audit March 2024)
+Status: CERTIFIED ✓
+
+STANDARD: ISO 14001:2015 (Environmental Management System)
+Certification Body: Bureau Veritas India
+Certificate Valid: March 2026
+Status: CERTIFIED ✓
+
+STANDARD: ISO 45001:2018 (Occupational Health and Safety Management)
+Certification Body: Bureau Veritas India
+Certificate Valid: March 2026
+Status: CERTIFIED ✓
+
+==========================================================================
+8. COMPLIANCE RISK SUMMARY AND PRIORITY ACTIONS
+==========================================================================
+
+IMMEDIATE RISK (Actions within 14 days):
+1. V-305 UT survey — corrosive service, most overdue. Risk of undetected
+   wall loss in aggressive slops service.
+2. V-302 PSV-302 recertification — Factory Act Section 31 compliance.
+
+URGENT RISK (Actions within 30 days):
+3. V-304 UT survey — unblock PESO certificate renewal.
+4. PESO renewal application for V-304 and V-305 (post UT survey).
+
+SHORT-TERM (Actions within 90 days):
+5. V-303 PSV-303A/B bench test and recertification (due June 2024).
+6. Q1-2024 EC quarterly emissions report submission (due April 2024).
+7. CMMS PM schedule audit to prevent future inspection overdue situations.
+
+MEDIUM-TERM (Actions within 6 months):
+8. V-302 dual PSV upgrade assessment (OISD-STD-116 Clause 6.4).
+9. Mid-year regulatory self-assessment (H1 2024).
+
+NON-COMPLIANCE SCORECARD (Q1 2024):
+- OISD-STD-116: 3 critical non-conformances [RED]
+- OISD-STD-118: 1 equipment warning (P-101) [AMBER]
+- Factory Act Section 31: 1 potential gap (PSV-302) [RED]
+- PESO: 2 certificates requiring renewal [RED]
+- EC-2019-HLD-042: COMPLIANT [GREEN]
+- Other statutory: COMPLIANT [GREEN]
+
+Prepared: P. Ghosh (Safety Officer) | Date: 31-March-2024
+Approved: N. Roy (Safety Manager) | Date: 02-April-2024
+Distribution: Plant Head, Engineering Manager, Maintenance Manager,
+Plant Engineer, Shift Charge Engineers

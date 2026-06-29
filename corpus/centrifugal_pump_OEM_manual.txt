@@ -1,0 +1,247 @@
+KSB PUMPEN GmbH
+OPERATING AND MAINTENANCE MANUAL
+Etanorm SYT Series — Centrifugal Process Pumps
+Document: KSB-TM-ETANORM-SYT-EN-2019-Rev.3
+Applicable Models: SYT 065-040-200 through SYT 125-100-315
+Application: Hydrocarbon Process Service
+
+==========================================================================
+SECTION 1: INTRODUCTION AND SCOPE
+==========================================================================
+This manual covers the installation, operation, and maintenance of KSB
+Etanorm SYT series end-suction centrifugal pumps for hydrocarbon process
+service. This series is specifically designed to meet API 610 (11th Edition)
+requirements for chemical and petroleum process applications.
+
+The Etanorm SYT is a single-stage, end-suction, back-pull-out design pump
+suitable for services including crude oil, refined products, chemical feed,
+and utility services. All models are equipped with double mechanical seals
+as standard for hydrocarbon applications.
+
+IMPORTANT: Failure to adhere to the maintenance intervals and limit values
+specified in this manual will void the product warranty and may result in
+equipment damage, personnel injury, or environmental release.
+
+==========================================================================
+SECTION 4: OPERATING LIMITS AND VIBRATION STANDARDS
+==========================================================================
+
+4.1 VIBRATION LIMITS — ISO 10816-7 AND API 610
+
+The following vibration limits apply to all Etanorm SYT pumps in
+hydrocarbon service:
+
+ZONE A (Normal — New or recently overhauled): < 1.8 mm/s RMS
+ZONE B (Satisfactory — Long-term continuous operation): 1.8 to 2.8 mm/s RMS
+ZONE C (Alert — Reduced service interval, investigate cause): 2.8 to 4.5 mm/s RMS
+ZONE D (Dangerous — Immediate action, risk of damage): > 4.5 mm/s RMS
+
+ALARM SETPOINTS (Factory Default — Adjustable by user):
+- Alert alarm: 3.5 mm/s RMS (recommended)
+- Trip: 6.0 mm/s RMS (recommended)
+
+MEASUREMENT LOCATIONS:
+- Drive End (DE) bearing housing: horizontal and vertical
+- Non-Drive End (NDE) bearing housing: horizontal and vertical
+- Measurement per ISO 10816-7: broadband RMS, 10–1000 Hz
+
+IMPORTANT NOTE: A vibration increase of >25% between consecutive monthly
+readings, even if the absolute value remains within Zone B, should trigger
+an investigation into root cause. Vibration trends are as important as
+absolute values.
+
+Common causes of elevated vibration in Etanorm SYT pumps:
+- Bearing wear (inner or outer race defects produce characteristic
+  frequencies at BPFI and BPFO in spectral analysis)
+- Shaft misalignment (produces 1× and 2× running speed in spectrum)
+- Impeller imbalance (produces 1× running speed with high phase sensitivity)
+- Cavitation (broadband noise increase, typically >500 Hz)
+- Structural resonance (check base fixings and grout condition)
+- Mechanical seal wear debris causing impeller damage (secondary effect)
+
+4.2 BEARING TEMPERATURE LIMITS
+
+Operating bearing temperature limits (measured at bearing housing outer
+race location using contact probe or embedded PT100):
+
+NORMAL OPERATING RANGE: 40°C to 65°C above ambient
+MAXIMUM CONTINUOUS OPERATING TEMPERATURE: 80°C (absolute)
+ALARM SETPOINT (Recommended): 75°C
+TRIP SETPOINT (Recommended): 85°C
+
+NOTE: Bearing temperature should be stable. A rising trend of >2°C per
+week sustained over 3 or more weeks indicates bearing condition degradation
+and requires investigation.
+
+Causes of elevated bearing temperature:
+- Lubrication starvation or degraded lubricant
+- Bearing wear (internal friction increases with wear)
+- Shaft misalignment (creates additional radial and axial load)
+- Over-lubrication (excess grease causes churning — temperature rises)
+- Incorrect bearing clearance after assembly
+
+Lubricant specification: ISO VG 46 mineral oil (or equivalent synthetic)
+Oil level: Maintain between MIN and MAX marks on sight glass
+Oil change interval: 2,000 operating hours or 12 months (whichever first)
+Oil analysis recommendation: Annual spectrographic analysis (iron content
+>20 ppm indicates bearing wear — recommend bearing inspection)
+
+4.3 SHAFT SEAL SPECIFICATIONS AND LIMITS
+
+All Etanorm SYT pumps in hydrocarbon service are fitted with double
+mechanical seals (API Plan 53A or 54 standard). Seal supplier: John Crane
+or equivalent API 682 certified manufacturer.
+
+ACCEPTABLE LEAKAGE:
+- Inner seal: Zero visible leakage acceptable (API 682 standard)
+- Any visible weeping at primary seal: Initiate monitoring regime
+- Active dripping (>3 drops/minute): Requires immediate maintenance
+  planning; continued operation increases risk of seal failure
+
+MECHANICAL SEAL SERVICE INTERVAL:
+- Scheduled replacement: Every 18 months or at first sign of weeping,
+  whichever occurs first
+- Do NOT defer seal replacement beyond 24 months under any circumstances,
+  regardless of observed condition
+
+SEAL CONDITION INDICATORS REQUIRING IMMEDIATE INSPECTION:
+1. Visible oil or process fluid film around gland area
+2. Discolouration of bearing housing paint near gland (heat/fluid staining)
+3. Increase in seal flush/barrier fluid consumption
+4. Increase in oil consumption >10% above established baseline
+5. Vibration increase (damaged seal faces can produce runout on shaft)
+
+WARNING: Mechanical seal degradation and bearing wear are coupled failure
+modes. Shaft vibration increases seal face wear; worn seal faces increase
+shaft runout. Once either condition is detected, the other must be
+investigated simultaneously.
+
+==========================================================================
+SECTION 5: COMMON FAILURE MODES AND PRECURSOR SYMPTOMS
+==========================================================================
+
+5.1 MECHANICAL SEAL FAILURE
+
+Description: Failure of one or both seal faces, leading to process fluid
+release through gland area.
+
+Failure Classification:
+- Type A (Gradual degradation): Precursor period typically 4–12 weeks
+- Type B (Sudden failure): No precursor warning; often due to dry running,
+  reverse rotation, or extreme shaft deflection
+
+PRECURSOR SEQUENCE FOR TYPE A (Gradual) FAILURE:
+Week 1–3: Minor increase in vibration (1×, 2× running speed components)
+Week 2–4: Bearing temperature begins rising (bearing wear increases shaft
+           deflection, increasing seal face stress)
+Week 3–6: Visible seal weeping commences (primary seal face wear opening)
+Week 4–8: Increased oil consumption (shaft runout increasing lube demand)
+Week 6–12: Weeping increases to active leak; secondary seal under stress
+Without intervention: Secondary seal failure → uncontrolled process release
+
+CRITICAL WARNING: The precursor pattern of simultaneous vibration increase,
+bearing temperature rise, and seal weeping is the highest-risk combination
+for rapid failure. When all three are present, failure timeline accelerates
+significantly vs individual symptoms.
+
+5.2 BEARING FAILURE
+
+Types: Inner race fatigue, outer race fatigue, rolling element fatigue,
+cage failure, lubrication failure.
+
+Precursor Sequence:
+- Stage 1: Faint high-frequency noise; slight temperature rise
+- Stage 2: Measurable vibration increase; periodic noise
+- Stage 3: Vibration in Zone C; significant temperature elevation
+- Stage 4: Continuous grinding noise; Zone D vibration → catastrophic
+
+Bearing life (L10): 25,000 hours at design conditions
+Reduced bearing life factors: Misalignment, overloading, poor lubrication,
+shaft vibration from other sources (e.g., cavitation, hydraulic unbalance)
+
+5.3 IMPELLER WEAR / CAVITATION
+
+Symptoms: Crackling/popping noise, performance degradation (reduced head
+and flow at same speed), vibration increase (broadband).
+Action: Check NPSH available vs required; inspect suction conditions.
+
+5.4 COUPLING FAILURE
+
+Type: Elastomeric coupling (standard fitment).
+Service interval: Inspect coupling elements every 12 months.
+Replace elastomeric elements every 3–4 years or if visible cracking noted.
+Symptoms of wear: High 1× vibration, visible rubber degradation.
+
+==========================================================================
+SECTION 6: MAINTENANCE SCHEDULE
+==========================================================================
+
+DAILY (Operator rounds):
+□ Check vibration (visual/auditory — or online sensor if installed)
+□ Check bearing temperature (touch or IR gun)
+□ Check seal area for weeping/leaks
+□ Check lube oil level (sight glass)
+□ Check suction and discharge pressures (vs baseline)
+□ Check current draw (motor amps)
+
+MONTHLY:
+□ Vibration measurement (ISO 10816 — record and trend)
+□ Bearing temperature measurement (record and trend)
+□ Oil sample for visual inspection (colour, clarity)
+□ Coupling inspection (visual — external)
+□ Check anchor bolts and baseplate for looseness
+
+12-MONTHLY (Scheduled PM):
+□ Oil change (or at 2,000 hours)
+□ Coupling element inspection and replacement if worn
+□ Mechanical seal condition assessment
+□ Bearing inspection (remove and examine if vibration in Zone C)
+□ Impeller running clearance measurement
+
+18-MONTHLY (Major PM):
+□ Mechanical seal replacement (mandatory — API 682 recommendation)
+□ Bearing replacement (mandatory if >18,000 hours or vibration elevated)
+□ Full shaft alignment check (cold and hot)
+□ Complete bearing housing clean and inspect
+□ Impeller, wear rings: measure and replace if clearance >2× design
+
+==========================================================================
+SECTION 7: SPARE PARTS REFERENCE (Etanorm SYT 100-080-250)
+==========================================================================
+
+Mechanical Seal Assembly (Double): KSB Part #3263.1 (John Crane 2800 series)
+Bearing Set (DE + NDE): KSB Part #3211.4 (SKF or equivalent)
+Coupling Elements (set of 6): KSB Part #3720.2
+Wear Ring (Impeller): KSB Part #1230.7
+Wear Ring (Casing): KSB Part #1230.8
+Shaft (with keyway): KSB Part #2100.1
+Impeller (standard): KSB Part #2200.3
+O-ring Set (complete): KSB Part #4610.9
+
+Lead time for Part #3263.1 (Mechanical Seal): 3–5 business days (ex-stock
+KSB Mumbai warehouse) or 2–3 weeks (manufacturer direct).
+
+Recommendation: Maintain one mechanical seal kit and one bearing set in
+local stores for all pumps rated HIGH criticality. Minimum stock for
+Etanorm SYT family: 2× Part #3263.1, 2× Part #3211.4.
+
+==========================================================================
+SECTION 8: TROUBLESHOOTING QUICK REFERENCE
+==========================================================================
+
+SYMPTOM: High vibration + high bearing temperature + seal weeping
+DIAGNOSIS: Advanced bearing wear with secondary seal degradation
+ACTION: Reduce load immediately; switch to standby pump; plan emergency
+        bearing and seal replacement. Do not defer >72 hours.
+
+SYMPTOM: High vibration only (temperature and seal normal)
+DIAGNOSIS: Misalignment, imbalance, or early bearing wear
+ACTION: Check alignment; vibration spectral analysis; increase monitoring
+
+SYMPTOM: Seal weeping only (vibration and temperature normal)
+DIAGNOSIS: Seal face wear (single-mode degradation)
+ACTION: Schedule seal replacement within next planned outage (within 30 days)
+
+SYMPTOM: High bearing temperature only
+DIAGNOSIS: Lubrication issue or early bearing wear
+ACTION: Check oil level and quality; take oil sample; inspect within 2 weeks

@@ -1,0 +1,216 @@
+AXIOM PETROCHEMICAL HALDIA UNIT 2
+INCIDENT INVESTIGATION REPORT
+Report Reference: IR-HLD-U2-2022-009
+Equipment: C-401 (Overhead Gas Compressor)
+Incident Date: 14-September-2022 | Report Date: 28-September-2022
+Classification: Unplanned Equipment Shutdown — Class 2 (No Injury, Production Loss)
+Prepared By: V. Singh (Plant Engineer) | Reviewed By: R. Das (Plant Head)
+Approved By: N. Roy (Safety Manager)
+
+==========================================================================
+1. INCIDENT SUMMARY
+==========================================================================
+On 14-September-2022 at 11:23 hours, C-401 (reciprocating overhead gas
+compressor, 1st and 2nd stage) tripped on high suction temperature alarm
+(TAHH-4011, setpoint: 52°C). Actual reading at trip: 56°C. Compressor
+failed to restart within normal parameters. Unplanned shutdown duration:
+31 hours (11:23 14-Sep-2022 to 18:15 15-Sep-2022).
+
+IMMEDIATE IMPACT:
+- Distillation unit overhead system pressure increased (FV-4001 venting to flare)
+- Approximately 3.8 tonnes/hour naphtha overhead product diverted to flare
+  (total flare loss: approximately 34 tonnes × Rs. 38,000/MT = Rs. 12.9 lakhs)
+- Distillation column throughput reduced 40% during shutdown period
+- Total production impact: approximately Rs. 28.4 lakhs
+
+NO INJURIES. NO ENVIRONMENTAL RELEASE BEYOND PERMITTED FLARING.
+
+==========================================================================
+2. EQUIPMENT DESCRIPTION
+==========================================================================
+Tag: C-401
+Description: Overhead Gas Compressor — First and Second Stage
+Manufacturer: Dresser-Rand (now Siemens Energy)
+Model: ESH-1 (2-stage reciprocating)
+Year of Installation: 2009
+Design Capacity: 4,200 Nm³/hr (combined)
+Suction Conditions (Design): 1.8 bar(g), 38°C
+Discharge Conditions: 22 bar(g), 1st stage; 145°C max (2nd stage outlet)
+Driver: 355 kW electric motor, 1485 RPM
+Criticality: HIGH
+Redundancy: C-402 (identical standby unit — same train)
+
+Last Major Overhaul: March 2021 (18 months before incident)
+Last PM (Valves, Packing): October 2021
+Hours Since Last Overhaul: 13,824 hours at time of incident
+
+==========================================================================
+3. PRECURSOR EVENTS (Reconstructed from Historian Data and Logs)
+==========================================================================
+
+WEEK 1 (22-August-2022 — 3 weeks before incident):
+Operator log entry (A-shift, 22-Aug): "Noticed inter-stage temperature
+slightly high — TI-4022 reading 92°C vs normal 88°C. Within trip limit
+(120°C). Mentioned to relief shift."
+No formal WO raised. Not entered into CMMS.
+
+DCS historian data analysis (conducted post-incident):
+- Inter-stage temperature TI-4022: gradual rise from 88°C to 92°C
+  over preceding 7 days.
+- Suction temperature TI-4011: stable at 36–38°C (normal).
+- Motor power consumption: 298 kW vs design 285 kW — 4.6% above baseline.
+
+WEEK 2 (29-August-2022 — 2 weeks before incident):
+Operator log entry (C-shift, 02-Sep): "C-401 running, TI-4022 now 96°C.
+Still within limits. Compressor sounding normal. No unusual vibration."
+Motor power: 305 kW (7% above baseline).
+
+WEEK 3 (05-September-2022 — 9 days before incident):
+Verbal communication between operators (documented in post-incident
+interviews, not formally logged): "Inter-stage temperature creeping up
+— around 99°C. Power consumption also up. Worth watching."
+Still no formal WO raised.
+
+Suction temperature TI-4011 first elevation noted: 40°C (minor, 2°C
+above design but within alarm limit of 48°C).
+
+WEEK 4 (09-September-2022 — 5 days before incident):
+DCS data: Suction temperature TI-4011 trending upward, now 44°C.
+Inter-stage temperature TI-4022: 105°C.
+Motor power: 318 kW (11.6% above baseline).
+
+Maintenance log: Operator reported to Shift Engineer that "compressor
+seems to be working harder." Shift Engineer acknowledged and said he
+would "keep an eye on it."
+
+No formal action taken. C-402 standby status not verified.
+
+13-September-2022 (1 day before incident):
+TI-4011 (suction temperature): 49°C — ABOVE ALARM SETPOINT of 48°C.
+ALARM ACTIVATED at 22:47 hours (Night shift).
+Night shift operator acknowledged alarm and logged: "Alarm acknowledged.
+Will monitor — slightly above setpoint, probably ambient temperature."
+
+No supervisor notified. No standby compressor C-402 brought to ready state.
+
+14-September-2022 — DAY OF INCIDENT:
+06:00: TI-4011 = 51°C. C-Shift operator notes high suction temperature.
+09:30: Site ambient temperature 38°C (hot day) — possibly contributing.
+11:23: TAHH-4011 HIGH HIGH alarm trips C-401 automatically. Suction temp: 56°C.
+11:25: Operator attempts restart — C-401 rejects start (ESD locked out on
+       high temperature). Standby C-402 start attempted — C-402 TRIP ON
+       STARTUP (separate issue: C-402 low oil pressure fault — undetected
+       because C-402 was not on hot standby and monthly check overdue).
+12:15: Maintenance called in. C-402 oil pressure fault resolved (blocked
+       strainer — cleared in 45 minutes). C-402 started at 14:30.
+       C-401 remained shut down pending investigation.
+
+==========================================================================
+4. ROOT CAUSE ANALYSIS
+==========================================================================
+
+DIRECT CAUSE:
+High suction temperature (56°C vs design 38°C) causing compressor auto-trip
+on TAHH-4011 protective shutdown.
+
+ROOT CAUSE 1: Inter-stage cooler HE-204 (Compressor Inter-stage Cooler)
+fouling. Inspection conducted 15-September: tubes found heavily fouled
+with iron oxide deposits and hydrocarbon residue. Estimated 40% flow
+reduction on cooling water side.
+Corrective Action: HE-204 cleaned, tubes inspected (all serviceable).
+
+ROOT CAUSE 2: Failure to act on precursor observations.
+The gradual rise in inter-stage temperature TI-4022 over 3 weeks (88 →
+105°C) and increasing power consumption (285 → 318 kW) were clearly
+visible in DCS data but were never formally escalated or investigated.
+Operator observations were communicated verbally but not converted to
+formal maintenance requests.
+Corrective Action: See Section 6.
+
+ROOT CAUSE 3: C-402 standby not maintained in hot standby condition.
+Monthly standby check of C-402 was overdue (last check July 2022 —
+2 months before incident). Blocked strainer in oil circuit was not
+detected. When standby compressor was needed, it had its own fault.
+Corrective Action: C-402 added to weekly operator round checks.
+
+CONTRIBUTING FACTOR: High ambient temperature (38°C) on incident day
+elevated suction temperature beyond what fouled HE-204 could manage.
+A clean HE-204 would have maintained suction temperature within limits
+even on a hot day.
+
+==========================================================================
+5. LESSONS LEARNED
+==========================================================================
+
+LESSON 1: GRADUAL PARAMETER DRIFTS ARE MORE DANGEROUS THAN SUDDEN EXCURSIONS
+The 3-week trend of rising inter-stage temperature and increasing power
+consumption was a clear signal of deteriorating performance. Each individual
+reading appeared "within limits" or only slightly above, creating a false
+sense of safety. The collective trend was a strong indicator of fouling.
+
+LESSON 2: VERBAL COMMUNICATIONS DO NOT CONSTITUTE MAINTENANCE ACTIONS
+Multiple operators noticed and commented on the anomalies. None raised
+a formal work order. In shift-work environments, verbal communications
+between shifts are unreliable. Any observation of abnormal equipment
+behavior MUST be entered into CMMS as a minimum "informational" record.
+
+LESSON 3: STANDBY EQUIPMENT MUST BE VERIFIED OPERATIONAL
+C-402 was assumed to be available but was not confirmed. For critical
+rotating equipment, standby units must be on confirmed hot standby with
+verified readiness to start on demand. C-402 monthly check to be added
+to operator round sheet.
+
+LESSON 4: MULTIPLE PARAMETERS TOGETHER ARE MORE SIGNIFICANT THAN ANY SINGLE ONE
+The combination of: rising inter-stage temperature + increasing power
+consumption + high ambient temperature = high risk of suction temperature
+excursion. No single parameter would have triggered action, but the
+pattern should have been recognized.
+
+LESSON 5: PROCESS HISTORIAN TRENDS MUST BE ACTIVELY MONITORED
+Post-incident analysis showed the trend was clearly visible in DCS
+historian data for 3 weeks. Real-time trend monitoring and automated
+deviation alerts would have enabled earlier intervention.
+
+==========================================================================
+6. CORRECTIVE ACTIONS AND IMPLEMENTATION STATUS
+==========================================================================
+
+Action 1: HE-204 cleaning and inspection (COMPLETED 15-Sep-2022)
+  HE-204 tubes cleaned. Performance restored. PM interval revised from
+  24-month to 12-month cleaning cycle for inter-stage coolers.
+
+Action 2: CMMS work order culture reinforcement (COMPLETED Oct-2022)
+  Training session conducted for all operators and shift engineers.
+  New standard: any observation of parameter >5% from established baseline
+  MUST result in CMMS entry (informational or maintenance request).
+  Reference: Training Record TRG-2022-011.
+
+Action 3: C-402 standby verification protocol (COMPLETED Sep-2022)
+  C-402 added to weekly operator round sheet. Weekly start test (no-load)
+  to be conducted every Friday by maintenance technician.
+
+Action 4: DCS alarm rationalization — C-401 (COMPLETED Nov-2022)
+  New intermediate alarm added: TI-4022 (inter-stage temp) alert at 95°C
+  (vs previous alarm only at trip point of 120°C).
+  New trend deviation alarm: power consumption >8% above 30-day average.
+
+Action 5: C-401 inter-stage cooler HE-204 annual PM added to CMMS
+  (COMPLETED — added November 2022, next cleaning due Nov-2023, COMPLETED
+  on schedule November 2023)
+
+==========================================================================
+7. REGULATORY NOTIFICATION
+==========================================================================
+Incident reported to: Chief Inspector of Factories, West Bengal (as required
+by Factory Act 1948 for shutdowns >4 hours involving rotating plant).
+Notification Reference: WB-CIF-2022-HLD-0914.
+OISD Regional Office Kolkata notified (courtesy notification per OISD
+Incident Reporting Guidelines, Circular 2018/04).
+
+==========================================================================
+SIGN-OFF
+==========================================================================
+Report Prepared By: V. Singh (Plant Engineer) | Date: 28-Sep-2022
+Reviewed By: R. Das (Plant Head) | Date: 02-Oct-2022
+Approved By: N. Roy (Safety Manager) | Date: 05-Oct-2022
+Filed In: AXIOM Incident Database INC-2022-009 | DMS: /incidents/2022/009

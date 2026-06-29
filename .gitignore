@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment — never commit real keys
+backend/.env
+
+# Model cache
+*.safetensors
+*.bin
+
+# Knowledge graph (rebuilt on ingest)
+backend/axiom_graph.json
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
+
+# Misc
+.DS_Store
+Thumbs.db
+*.log

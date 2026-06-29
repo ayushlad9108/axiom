@@ -1,0 +1,173 @@
+AXIOM PETROCHEMICAL HALDIA UNIT 2
+MAINTENANCE HISTORY — EQUIPMENT TAG: P-101 (Crude Feed Pump)
+Manufacturer: KSB Pumpen GmbH | Model: Etanorm SYT 100-080-250
+Service: Crude Oil Feed to Distillation Column C-101
+Criticality: HIGH | Redundancy: P-102 (Hot Standby)
+
+==========================================================================
+WORK ORDER: WO-2024-0312
+Date: 12-March-2024
+Reported By: R. Bhattacharyya (Shift Engineer)
+Category: Condition Monitoring Finding
+Priority: P2 — Attention Required
+==========================================================================
+OBSERVATION:
+Routine vibration survey conducted as part of monthly condition monitoring
+program. Vibration amplitude on pump bearing housing (Drive End) recorded
+at 2.1 mm/s RMS (ISO 10816 Band B upper boundary). Previous reading from
+February 2024 was 1.6 mm/s — an increase of 31% over 28 days.
+
+Bearing temperature at drive end recorded at 78°C. Normal operating
+baseline is 65°C. Acceptable limit per OEM is 80°C. Current reading is
+within limits but elevated by 13°C over baseline.
+
+Lubrication oil level checked — within sight glass range. Oil color
+slightly darker than reference sample.
+
+ACTIONS TAKEN:
+- Vibration reading logged in CMMS (Maximo WO-2024-0312)
+- Bearing temperature alarm setpoint reviewed — currently set at 85°C
+- Recommended: Increase vibration monitoring frequency to weekly
+- Recommended: Oil sample sent to lube lab for spectroscopic analysis
+- P&ID reference: Drawing No. HLD-U2-P-101-001 Rev.4
+
+OIL ANALYSIS RESULT (received 18-March-2024):
+Fe: 22 ppm (elevated, baseline <10 ppm) — indicative of bearing wear
+Cu: 6 ppm (within normal)
+Viscosity: 46.2 cSt at 40°C (slightly above specification 46.0 cSt)
+Report: Bearing wear particles detected. Monitoring recommended.
+
+Closed By: S. Kumar (Maintenance Supervisor) | 19-March-2024
+
+==========================================================================
+WORK ORDER: WO-2024-0421
+Date: 21-April-2024
+Reported By: T. Chakraborty (Operator, B-Shift)
+Category: Preventive Maintenance + Observation
+Priority: P2 — Attention Required
+==========================================================================
+OBSERVATION:
+Weekly vibration survey (per WO-2024-0312 recommendation): 2.7 mm/s RMS
+(Drive End). Trend continuing upward. Non-Drive End: 1.9 mm/s.
+
+Operator noted oil consumption has increased by approximately 15% compared
+to the same period in prior quarter. Monthly lube oil top-up volume has
+risen from ~0.8L to ~0.9L.
+
+CRITICAL FINDING: Minor mechanical seal weep observed on inboard seal
+face. Small accumulation of crude oil film around gland area — no active
+drip, but visible discolouration on bearing housing paint. Leak rate
+estimated <0.1 mL/min by field technician A. Roy.
+
+Seal type: Double mechanical seal, John Crane Type 2800
+Seal installation date: 14-September-2022 (18.6 months ago — slightly
+past the 18-month OEM recommended service interval)
+
+ACTIONS TAKEN:
+- Seal weep photographed and logged (Photo Ref: P101-SEAL-APR24-001)
+- Increased inspection frequency: daily visual checks
+- Maintenance planner notified to prepare seal replacement job card
+- P-102 hot standby status verified — operational
+- Vibration approaching OEM warning threshold (2.8 mm/s)
+
+Risk Assessment: MEDIUM — Escalate if weep rate increases or vibration
+exceeds 2.8 mm/s
+
+Closed By: S. Kumar (Maintenance Supervisor) | 22-April-2024
+
+==========================================================================
+WORK ORDER: WO-2024-0519
+Date: 19-May-2024
+Reported By: A. Roy (Mechanical Technician)
+Category: Corrective Maintenance — Urgent
+Priority: P1 — Urgent Action Required
+==========================================================================
+OBSERVATION:
+Vibration amplitude now 3.8 mm/s RMS (Drive End) — exceeds OEM ISO 10816
+alert threshold of 2.8 mm/s. Non-Drive End: 2.9 mm/s.
+
+Bearing temperature: 82°C (now exceeding OEM limit of 80°C).
+
+Mechanical seal condition significantly worsened since April inspection.
+Active weeping observed — visible drip at approximately 3–5 drops/minute.
+Crude oil accumulation on pump baseplate. Fire risk assessment initiated.
+
+Lube oil top-up required every 3 days (previously weekly).
+
+ACTIONS TAKEN:
+- Area classified as hot work restriction zone
+- P-102 standby pump started and load gradually transferred (60% on P-102)
+- P-101 load reduced to 40% pending seal replacement
+- Emergency PR raised to Stores for KSB Mechanical Seal Kit Part #3263.1
+- Permit-to-Work (PTW) initiated for seal replacement — scheduled 24-May
+- Engineering review requested: root cause of accelerated vibration
+
+CURRENT STATUS: P-101 running at reduced load (40%). Seal replacement
+planned within 5 days. Safety barrier erected around pump.
+
+Closed By: V. Singh (Plant Engineer) | 20-May-2024
+
+==========================================================================
+HISTORICAL INCIDENT REFERENCE: INC-2019-0612
+Date: 12-June-2019
+Equipment: P-101 (Crude Feed Pump) — same equipment, same service
+Classification: Unplanned Shutdown — Equipment Failure
+Report Reference: IR-HLD-U2-2019-006
+==========================================================================
+INCIDENT SUMMARY:
+At 03:47 hours on 12-June-2019, P-101 tripped on high vibration (auto-trip
+setpoint: 7.5 mm/s). Shift operator attempted restart — pump failed to
+achieve normal operating speed. Manual inspection at 04:15 hours revealed
+catastrophic mechanical seal failure: primary seal faces broken, secondary
+containment seal partially compromised.
+
+Crude oil release: approximately 45 litres contained in drip tray.
+No fire, no personnel injury. Environmental impact: negligible (contained).
+
+UNPLANNED DOWNTIME: 18 hours (04:00 12-June to 22:00 12-June-2019)
+Production loss estimate: 1,800 MT crude processing capacity
+Cost: Rs. 4.2 lakhs (parts + overtime + lost production pro-rated)
+
+ROOT CAUSE ANALYSIS (RCA-2019-006):
+Root Cause: Progressive mechanical seal degradation leading to catastrophic
+failure.
+Contributing Cause 1: Vibration increase not acted upon in timely manner.
+Contributing Cause 2: Seal service interval overdue by 4 months at time
+of failure.
+Contributing Cause 3: Bearing wear increased shaft runout, accelerating
+seal face wear.
+
+PRECURSOR TIMELINE (reconstructed from historian data):
+Week -6: Vibration 1.8 mm/s (normal)
+Week -5: Vibration 2.2 mm/s (first warning sign — not actioned)
+Week -4: Vibration 2.9 mm/s (exceeded OEM threshold — alert raised)
+Week -3: Bearing temperature 76°C (elevated), oil consumption up ~12%
+Week -2: Mechanical seal weep first observed (minor)
+Week -1: Vibration 4.1 mm/s, seal leak increased
+Day of failure: Vibration 7.5 mm/s → auto-trip
+
+LESSONS LEARNED:
+1. Vibration trend analysis must trigger mandatory inspection at 2.8 mm/s
+2. Seal replacement must not exceed 18-month service interval
+3. Bearing wear and seal condition are coupled failure modes — must be
+   assessed together, not independently
+4. Hot standby pump must be verified operational before reducing load
+
+CORRECTIVE ACTIONS IMPLEMENTED (2019):
+- Vibration alarm reduced from 5.0 to 3.5 mm/s (alert) / 6.0 mm/s (trip)
+- Mandatory seal inspection added to 12-month PM schedule
+- P-102 hot standby checks added to daily operator rounds
+- RCA findings incorporated into operator training module TRG-2019-014
+
+==========================================================================
+CURRENT STATUS SUMMARY (as of data extract: June 2024)
+==========================================================================
+Current Vibration (P-101 DE): 3.8 mm/s  [WARNING — above OEM limit]
+Current Bearing Temp (P-101 DE): 82°C    [WARNING — above OEM limit]
+Mechanical Seal: Active weeping          [WARNING — requires replacement]
+Oil Consumption: +15% vs baseline        [ELEVATED]
+Last Seal Replacement: Sep-2022          [20+ months — overdue]
+
+RISK ASSESSMENT: HIGH
+Pattern matches precursor sequence of June 2019 failure event.
+Immediate intervention recommended.

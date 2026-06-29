@@ -1,0 +1,144 @@
+AXIOM PETROCHEMICAL HALDIA UNIT 2
+INSPECTION REPORT — EQUIPMENT TAG: HE-203 (Crude Preheat Exchanger)
+Manufacturer: Thermax India Ltd. | Type: Shell & Tube, BEM Configuration
+Service: Crude Oil Preheat (Crude-side: Shell, Hot Condensate: Tube)
+Design Pressure (Shell): 15 bar(g) | Design Pressure (Tube): 22 bar(g)
+Design Temperature: 220°C | Surface Area: 485 m²
+Criticality: HIGH | Last Cleaned: Q2-2022 (48 months ago)
+Inspection Authority: PESO Certified Inspector — D. Nair (Cert #PESO-2019-4412)
+
+==========================================================================
+INSPECTION RECORD: INS-2024-Q1-HE203
+Period: Q1 2024 (January–March 2024)
+Type: Online Performance Monitoring (Operational Data Review)
+Inspector: Process Engineer — K. Rao
+==========================================================================
+PERFORMANCE DATA SUMMARY — Q1 2024:
+
+DIFFERENTIAL PRESSURE (Shell Side):
+- January 2024: 0.48 bar (slightly above baseline)
+- February 2024: 0.65 bar (62% above baseline)
+- March 2024: 0.80 bar (DOUBLE the established baseline of 0.40 bar)
+- Design maximum allowable dP: 1.2 bar(g)
+- Trend: Consistently increasing — indicative of progressive fouling
+
+HEAT TRANSFER COEFFICIENT:
+- Baseline (Q2 2022, post-cleaning): U = 312 W/m²·K
+- Q4 2023: U = 298 W/m²·K (4.5% reduction)
+- Q1 2024: U = 274 W/m²·K (12.2% reduction from baseline)
+- Fouling resistance (Rf) calculated: 0.000142 m²·K/W
+  (TEMA standard for crude oil service: 0.000176 m²·K/W — approaching limit)
+
+TEMPERATURE PERFORMANCE:
+- Shell-side inlet (crude in): 42°C (design: 40°C — within tolerance)
+- Shell-side outlet (crude out): 127°C (design: 135°C — 8°C BELOW design)
+- Tube-side inlet (condensate in): 158°C (within tolerance)
+- Tube-side outlet (condensate out): 92°C (design: 88°C — 4°C ABOVE design)
+  This indicates heat not being transferred efficiently to crude side.
+
+EFFICIENCY CALCULATION:
+Current heat duty: 4,820 kW
+Design heat duty: 5,480 kW
+Efficiency: 87.9% (threshold for mandatory action: 85%)
+Current efficiency approaching action threshold.
+
+OBSERVATIONS:
+The combination of doubled differential pressure, 12% reduction in heat
+transfer coefficient, and elevated shell-side outlet temperature strongly
+indicates shell-side fouling — consistent with crude oil asphaltene
+and scale deposition pattern.
+
+Risk: If fouling continues at current trajectory, heat exchanger will
+reach minimum acceptable efficiency within approximately 6–8 weeks
+(estimated April–May 2024 without intervention).
+
+==========================================================================
+INSPECTION RECORD: INS-2024-FEB-HE203
+Date: 15-February-2024
+Type: Visual External Inspection + Nozzle Condition Check
+Inspector: D. Nair (PESO Certified Inspector)
+==========================================================================
+FINDINGS:
+1. External shell condition: Satisfactory. No external corrosion detected.
+   Paint condition: 70% intact. Recommend repainting at next shutdown.
+2. Shell-side inlet nozzle: Minor fouling residue visible around flange
+   face — consistent with internal fouling indicated by process data.
+3. Shell-side drain valve: Stiff operation — WO raised for lubrication.
+4. Expansion bellows (shell): In satisfactory condition. No cracks or
+   deformation observed.
+5. Insulation: 85% intact. Two sections require replacement.
+6. Support legs: No settlement or corrosion. Satisfactory.
+7. Nameplate: Legible, PESO certification tag current until Oct 2024.
+
+NOTE: Online inspection cannot assess internal tube condition. Internal
+inspection requires shutdown and blinding. Last internal inspection was
+during Q2 2022 cleaning outage (see report INS-2022-Q2-HE203).
+
+Inspector Recommendation: Internal inspection and cleaning to be scheduled
+at next planned shutdown. Current fouling trajectory indicates cleaning
+should not be deferred beyond Q3 2024.
+
+==========================================================================
+HISTORICAL REFERENCE: HE-201 TUBE BUNDLE FAILURE — 2021
+Equipment: HE-201 (Crude Preheat Exchanger — same service, parallel train)
+Incident Date: 14-August-2021
+Report Reference: IR-HLD-U2-2021-008
+==========================================================================
+INCIDENT SUMMARY:
+HE-201 experienced tube bundle failure following undetected progressive
+fouling. Three tubes in the bottom pass failed (tube-to-tubesheet joint
+failure) resulting in cross-contamination of shell and tube streams.
+
+Unplanned shutdown duration: 72 hours
+Tube bundle replacement cost: Rs. 18.6 lakhs
+Total downtime cost (lost production): Rs. 31.2 lakhs
+
+PRECURSOR PATTERN (reconstructed):
+Month -5: dP 0.42 bar (slight rise, no action)
+Month -4: dP 0.58 bar (concern noted in log, cleaning "deferred to shutdown")
+Month -3: dP 0.71 bar (heat transfer coefficient reduced 9%)
+Month -2: dP 0.89 bar (outlet temp 6°C below design — concern raised)
+Month -1: dP 1.04 bar (efficiency 82% — below action threshold)
+Failure: Tube-side pressure spike detected, cross-contamination alarm
+
+ROOT CAUSE: Fouling-induced flow maldistribution causing local high
+velocity regions. Tubesheet joint fatigue from thermal cycling under
+non-uniform flow conditions. Tube failure initiated at tubesheet.
+
+KEY FINDING: If chemical cleaning had been conducted when dP exceeded
+0.65 bar, tube bundle failure would have been avoided. Decision to defer
+cleaning to avoid production interruption resulted in 3× longer shutdown.
+
+==========================================================================
+MAINTENANCE RECORDS — HE-203 CLEANING HISTORY
+==========================================================================
+Q2 2022 (May 2022): Full mechanical cleaning — tube side and shell side
+  Result: dP restored to 0.40 bar. HTC restored to 312 W/m²·K.
+  Tubes inspected: 3 tubes plugged (minor pitting). Bundle in serviceable
+  condition.
+  
+Q1 2020 (February 2020): Chemical cleaning (online, circulation method)
+  Result: dP reduced from 0.72 to 0.51 bar (partial restoration).
+  Recommendation: Full mechanical cleaning at next shutdown.
+  
+2018 (November 2018): Full mechanical cleaning during major turnaround.
+  Bundle replaced (original bundle, installed 2011, 7 years service).
+
+==========================================================================
+CURRENT STATUS SUMMARY (Q1 2024)
+==========================================================================
+Shell-side dP: 0.80 bar          [WARNING — double baseline]
+Heat Transfer Coefficient: 274 W/m²·K  [WARNING — 12% below baseline]
+Shell-side Outlet Temp: 127°C    [WARNING — 8°C below design]
+Overall Efficiency: 87.9%        [CAUTION — approaching action threshold]
+Last Chemical Cleaning: Q2-2022  [24 months — overdue per PM schedule]
+PESO Certification: Valid to Oct-2024
+
+RISK ASSESSMENT: MEDIUM-HIGH
+Current fouling trajectory closely mirrors HE-201 pre-failure pattern.
+Chemical cleaning recommended within next planned shutdown window.
+Do NOT defer beyond Q3 2024.
+
+Required Action: Schedule chemical cleaning. Increase dP monitoring to
+daily readings. If dP exceeds 1.0 bar, escalate to immediate shutdown
+for cleaning.
